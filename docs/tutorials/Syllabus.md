@@ -18,10 +18,10 @@ A structured learning path from understanding Job Fit interviews to delivering a
 
 ## 02-Job-Fit-Coaching
 
-**Problem Solved**: Extracting authentic, coherent answers from your real experiences instead of relying on templates or memorized scripts.
+**Problem Solved**: Extracting authentic answers from real experiences through deep reflection instead of memorized scripts.
 
-**Main Concepts**: AI-powered deep interview through a Claude Project. The coaching tool uncovers your true motivations, career direction, and unique connection to your target role by asking follow-up questions that reveal concrete details and underlying patterns.
+**Main Concepts**: AI-powered coaching via Claude Project. Tool conducts deep interviews uncovering your true motivations, career direction, and unique connection to target roles through follow-up questions revealing concrete details and patterns.
 
-**Hands-On Task**: Create a Claude Project, run 3-5 complete coaching cycles (each generating a three-part answer: story, interview response, analysis), and identify the common thread across your answers.
+**Hands-On Task**: Create Claude Project, run 3-5 coaching cycles generating personalized answers (story, response, analysis), identify common threads.
 
-**After Completion**: You have 3-5 concrete, personalized answers backed by specific life moments. You can articulate your coherent narrative and see how your experiences point consistently in one direction.
+**After Completion**: You have 3-5 concrete, backed answers. You articulate your coherent narrative and see how experiences consistently point in one direction.
